@@ -1,4 +1,4 @@
-<img src="RIpart_logo.png" width="140" alt="RIpart logo" />
+<img src="RIpart_logo.png" width="200" alt="RIpart logo" />
 
 # RIpart Shiny Connect
 
