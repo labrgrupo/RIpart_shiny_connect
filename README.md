@@ -4,7 +4,7 @@
 
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-0078B4?style=flat)](./LICENSE.txt)
 [![Last commit](https://img.shields.io/github/last-commit/labrgrupo/RIpart_shiny_connect/main?style=flat&label=last%20commit&color=2ea44f)](https://github.com/labrgrupo/RIpart_shiny_connect/commits/main/)
-![Version: 4.6.10](https://img.shields.io/badge/version-4.6.10-0078B4?style=flat)
+![Version: 4.6.16](https://img.shields.io/badge/version-4.6.16-0078B4?style=flat)
 
 <div align="justify">
 
@@ -92,7 +92,7 @@ Commit `app.R` and `manifest.json` together and push to the configured branch. I
 
 If you use RIpart in published work, cite the software and record the version displayed in the app.
 
-> Dias, A. C. *RIpart Shiny Connect — Reference Interval Partitioning* (version 4.6.10) [R Shiny software]. Grupo Lab R. [https://github.com/labrgrupo/RIpart_shiny_connect](https://github.com/labrgrupo/RIpart_shiny_connect)
+> Dias, A. C. *RIpart Shiny Connect — Reference Interval Partitioning* (version 4.6.16) [R Shiny software]. Grupo Lab R. [https://github.com/labrgrupo/RIpart_shiny_connect](https://github.com/labrgrupo/RIpart_shiny_connect)
 
 ## Support and license
 
