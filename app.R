@@ -15,7 +15,7 @@
 ## 1.1. Upload limit and package dependencies
 # Configure the Shiny upload limit and load the analysis and display packages.
 
-RP_VERSION <- "4.6.15"
+RP_VERSION <- "4.6.16"
 options(shiny.maxRequestSize = 2048 * 1024^2, save.workspace = FALSE)
 
 
